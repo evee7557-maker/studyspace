@@ -1,0 +1,5 @@
+{"name":"studyspace","version":"0.2.0","main":"main.js","description":"StudySpace study planner",
+"scripts":{"start":"electron .","dist":"electron-builder --win nsis","cap:add":"cap add android && cap add ios","cap:sync":"cap sync","cap:android":"cap open android"},
+"build":{"appId":"com.studyspace.app","productName":"StudySpace","files":["main.js","www/**"],"win":{"target":"nsis"}},
+"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.1.8","@capacitor/cli":"^6.1.0"},
+"dependencies":{"@capacitor/core":"^6.1.0","@capacitor/android":"^6.1.0","@capacitor/ios":"^6.1.0","@capacitor/local-notifications":"^6.1.0"}}
